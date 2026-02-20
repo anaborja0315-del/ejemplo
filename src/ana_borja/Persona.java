@@ -70,6 +70,7 @@ public class Persona {
         persona1.setNombre("will");
         
         System.out.println(persona1.getNombre());
+        System.out.println("");
         
     }
     
